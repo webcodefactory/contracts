@@ -13,6 +13,11 @@ final class InvoiceCorrectionSendRequested
     public function __construct(
         public string $invoiceId,
         public string $orderId,
+        /** Number of the correcting invoice */
+        public string $correctionNumber,
+        /** Number of the invoice it corrects */
+        public string $correctedInvoiceNumber,
+        public string $reason,
         public \DateTimeImmutable $requestedAt,
         public string $correlationId,
         public ?string $tenantId = null,
